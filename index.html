@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fernando Kie — Portfolio</title>
+  <meta name="description" content="Fernando Kie — Tech Enthusiast & Developer"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-inner">
+    <div class="loader-logo">FK</div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+    <p class="loader-sub">Initializing...</p>
+  </div>
+</div>
+
+<!-- SIDEBAR NAV (desktop) -->
+<aside id="sidebar">
+  <a href="#home" class="sidebar-logo">FK<span class="dot">.</span></a>
+  <nav class="sidebar-nav">
+    <a href="#home" class="s-link active" data-label="Home"><span class="s-num">01</span></a>
+    <a href="#about" class="s-link" data-label="About"><span class="s-num">02</span></a>
+    <a href="#skills" class="s-link" data-label="Skills"><span class="s-num">03</span></a>
+    <a href="#projects" class="s-link" data-label="Projects"><span class="s-num">04</span></a>
+    <a href="#blog" class="s-link" data-label="Blog"><span class="s-num">05</span></a>
+    <a href="#contact" class="s-link" data-label="Contact"><span class="s-num">06</span></a>
+  </nav>
+  <div class="sidebar-socials">
+    <a href="mailto:penuba4@gmail.com" class="soc-icon" title="Email">✉</a>
+    <a href="https://www.linkedin.com/in/fernando-kie-9525293ab/" target="_blank" class="soc-icon" title="LinkedIn">in</a>
+  </div>
+  <div class="sidebar-scroll-pct" id="scroll-pct">0%</div>
+</aside>
+
+<!-- MOBILE TOP NAV -->
+<nav id="top-nav">
+  <a href="#home" class="top-logo">FK<span class="dot">.</span></a>
+  <button id="hamburger">☰</button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div id="mobile-menu">
+  <button id="close-menu">✕</button>
+  <ul>
+    <li><a href="#home" class="mob-link">01 — Home</a></li>
+    <li><a href="#about" class="mob-link">02 — About</a></li>
+    <li><a href="#skills" class="mob-link">03 — Skills</a></li>
+    <li><a href="#projects" class="mob-link">04 — Projects</a></li>
+    <li><a href="#blog" class="mob-link">05 — Blog</a></li>
+    <li><a href="#contact" class="mob-link">06 — Contact</a></li>
+  </ul>
+</div>
+
+<!-- MAIN CONTENT -->
+<main id="main">
+
+  <!-- HERO -->
+  <section id="home">
+    <div class="hero-left">
+      <div class="hero-tag">
+        <span class="tag-dot"></span> Available for work
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-line">Hello,</span>
+        <span class="hero-line">I'm <em id="typewriter"></em><span class="cursor">|</span></span>
+      </h1>
+      <p class="hero-role">Tech Enthusiast <span class="sep">×</span> Developer</p>
+      <p class="hero-desc">I help businesses and individuals build powerful digital experiences — from custom websites to complete tech solutions.</p>
+      <div class="hero-cta">
+        <a href="#contact" class="cta-main">Let's Talk →</a>
+        <a href="#projects" class="cta-ghost">View Work</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-card-big">
+        <div class="hcb-top">
+          <span class="hcb-label">DEVELOPER</span>
+          <span class="hcb-year">2025</span>
+        </div>
+        <div class="hcb-avatar">FK</div>
+        <div class="hcb-name">Fernando Kie</div>
+        <div class="hcb-loc">📍 Indonesia</div>
+        <div class="hcb-tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Figma</span><span>Git</span>
+        </div>
+      </div>
+      <div class="hero-mini-cards">
+        <div class="hmc">
+          <span class="hmc-num">20+</span>
+          <span class="hmc-label">Projects</span>
+        </div>
+        <div class="hmc">
+          <span class="hmc-num">2+</span>
+          <span class="hmc-label">Years</span>
+        </div>
+        <div class="hmc">
+          <span class="hmc-num">100%</span>
+          <span class="hmc-label">Satisfaction</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">scroll ↓</div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-wrap">
+      <div class="about-header reveal">
+        <span class="sec-num">02</span>
+        <h2 class="sec-title">About Me</h2>
+        <div class="sec-line"></div>
+      </div>
+      <div class="about-body">
+        <div class="about-photo-col reveal">
+          <div class="photo-frame">
+            <div class="photo-placeholder">FK</div>
+            <div class="photo-border"></div>
+          </div>
+          <div class="about-quick-info">
+            <div class="qi-item"><span class="qi-label">Name</span><span class="qi-val">Fernando Kie</span></div>
+            <div class="qi-item"><span class="qi-label">Email</span><a href="mailto:penuba4@gmail.com" class="qi-val qi-link">penuba4@gmail.com</a></div>
+            <div class="qi-item"><span class="qi-label">LinkedIn</span><a href="https://www.linkedin.com/in/fernando-kie-9525293ab/" target="_blank" class="qi-val qi-link">fernando-kie</a></div>
+            <div class="qi-item"><span class="qi-label">Status</span><span class="qi-val qi-open">Open to work ✓</span></div>
+          </div>
+        </div>
+        <div class="about-text-col reveal">
+          <p class="about-big-text">"Turning curiosity into code, and code into impact."</p>
+          <p class="about-p">I'm Fernando Kie — a tech enthusiast and developer who turns a deep passion for technology into real solutions. What started as curiosity about how websites and systems work has grown into a mission: helping people and businesses build a strong and reliable digital presence.</p>
+          <p class="about-p">With hands-on experience in web development, UI design, and technology problem-solving, I bring both technical skills and creative thinking to every project. I've worked on projects ranging from small business websites to complex tech integrations.</p>
+          <div class="about-skills-row">
+            <div class="asr-item">
+              <div class="asr-bar"><div class="bar-fill" data-width="85"></div></div>
+              <div class="asr-info"><span>Web Development</span><span>85%</span></div>
+            </div>
+            <div class="asr-item">
+              <div class="asr-bar"><div class="bar-fill" data-width="78"></div></div>
+              <div class="asr-info"><span>UI / UX Design</span><span>78%</span></div>
+            </div>
+            <div class="asr-item">
+              <div class="asr-bar"><div class="bar-fill" data-width="90"></div></div>
+              <div class="asr-info"><span>Problem Solving</span><span>90%</span></div>
+            </div>
+            <div class="asr-item">
+              <div class="asr-bar"><div class="bar-fill" data-width="88"></div></div>
+              <div class="asr-info"><span>Team Collaboration</span><span>88%</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="skills-wrap">
+      <div class="skills-header reveal">
+        <span class="sec-num">03</span>
+        <h2 class="sec-title">Skills</h2>
+        <div class="sec-line"></div>
+      </div>
+      <!-- Horizontal scrolling skill marquee -->
+      <div class="marquee-wrap">
+        <div class="marquee-track">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Figma</span><span>Git</span><span>Responsive Design</span><span>Node.js</span><span>Linux</span><span>Networking</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Figma</span><span>Git</span><span>Responsive Design</span><span>Node.js</span><span>Linux</span><span>Networking</span>
+        </div>
+      </div>
+      <div class="skills-grid reveal">
+        <div class="sk-card">
+          <div class="sk-num">01</div>
+          <div class="sk-icon">🌐</div>
+          <h3>Web Development</h3>
+          <p>Building professional, fast, and functional websites from landing pages to full multi-page web apps with clean, modern code.</p>
+          <div class="sk-stack"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span></div>
+        </div>
+        <div class="sk-card sk-card-accent">
+          <div class="sk-num">02</div>
+          <div class="sk-icon">📱</div>
+          <h3>Responsive Design</h3>
+          <p>Websites that look perfect on all devices. Mobile-first approach for the best experience everywhere.</p>
+          <div class="sk-stack"><span>Flexbox</span><span>CSS Grid</span><span>Bootstrap</span></div>
+        </div>
+        <div class="sk-card">
+          <div class="sk-num">03</div>
+          <div class="sk-icon">🎨</div>
+          <h3>UI / UX Design</h3>
+          <p>Creating intuitive and visually appealing interfaces that provide excellent user experiences and drive engagement.</p>
+          <div class="sk-stack"><span>Figma</span><span>Wireframing</span><span>Prototyping</span></div>
+        </div>
+        <div class="sk-card">
+          <div class="sk-num">04</div>
+          <div class="sk-icon">⚙️</div>
+          <h3>Tech Solutions</h3>
+          <p>Troubleshooting software, system setup, configuration, and technical consulting for individuals and businesses.</p>
+          <div class="sk-stack"><span>Git</span><span>Linux</span><span>Networking</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="projects-wrap">
+      <div class="projects-header reveal">
+        <span class="sec-num">04</span>
+        <h2 class="sec-title">Projects</h2>
+        <div class="sec-line"></div>
+        <div class="filter-bar">
+          <button class="fb active" data-filter="all">All</button>
+          <button class="fb" data-filter="web">Web</button>
+          <button class="fb" data-filter="design">Design</button>
+          <button class="fb" data-filter="tech">Tech</button>
+        </div>
+      </div>
+      <!-- Stacked list layout instead of grid -->
+      <div class="project-list">
+        <div class="pl-item reveal" data-cat="web">
+          <div class="pl-num">01</div>
+          <div class="pl-info">
+            <div class="pl-top">
+              <h3>E-Commerce Landing Page</h3>
+              <span class="pl-tag web-tag">Web Dev</span>
+            </div>
+            <p>Fully responsive product landing page with interactive UI and clean code — designed to convert visitors into buyers.</p>
+            <div class="pl-tech"><span>HTML5</span><span>CSS Grid</span><span>JS</span></div>
+          </div>
+          <div class="pl-result">
+            <span class="plr-label">Result</span>
+            <span class="plr-val">Perf 96 · SEO 100 · &lt;1.3s load</span>
+          </div>
+        </div>
+        <div class="pl-item reveal" data-cat="web">
+          <div class="pl-num">02</div>
+          <div class="pl-info">
+            <div class="pl-top">
+              <h3>Business Multi-Page Website</h3>
+              <span class="pl-tag web-tag">Web Dev</span>
+            </div>
+            <p>Complete website for a local business — contact form, services listing, about page, and Google Maps integration.</p>
+            <div class="pl-tech"><span>HTML5</span><span>CSS</span><span>JS</span></div>
+          </div>
+          <div class="pl-result">
+            <span class="plr-label">Result</span>
+            <span class="plr-val">On time · 100% satisfied</span>
+          </div>
+        </div>
+        <div class="pl-item reveal" data-cat="design">
+          <div class="pl-num">03</div>
+          <div class="pl-info">
+            <div class="pl-top">
+              <h3>Mobile-First Redesign</h3>
+              <span class="pl-tag design-tag">Design</span>
+            </div>
+            <p>Rebuilt an outdated website from scratch with mobile-first approach, improving load time and UX across all devices.</p>
+            <div class="pl-tech"><span>Responsive</span><span>Figma</span><span>CSS</span></div>
+          </div>
+          <div class="pl-result">
+            <span class="plr-label">Result</span>
+            <span class="plr-val">12 breakpoints · Zero overflow</span>
+          </div>
+        </div>
+        <div class="pl-item reveal" data-cat="tech">
+          <div class="pl-num">04</div>
+          <div class="pl-info">
+            <div class="pl-top">
+              <h3>Page Speed Optimization</h3>
+              <span class="pl-tag tech-tag">Tech</span>
+            </div>
+            <p>WebP optimization, CSS/JS minification, lazy loading, browser caching. Measured before and after with real data.</p>
+            <div class="pl-tech"><span>PageSpeed</span><span>GTmetrix</span><span>WebP</span></div>
+          </div>
+          <div class="pl-result">
+            <span class="plr-label">Result</span>
+            <span class="plr-val">4.3s → 1.1s · -68% weight</span>
+          </div>
+        </div>
+        <div class="pl-item reveal" data-cat="web">
+          <div class="pl-num">05</div>
+          <div class="pl-info">
+            <div class="pl-top">
+              <h3>Portfolio Website</h3>
+              <span class="pl-tag web-tag">Web Dev</span>
+            </div>
+            <p>Dark/light mode, typewriter effect, scroll reveal, responsive layout — all in a single well-structured page.</p>
+            <div class="pl-tech"><span>HTML5</span><span>CSS Animations</span><span>Vanilla JS</span></div>
+          </div>
+          <div class="pl-result">
+            <span class="plr-label">Status</span>
+            <span class="plr-val">🔄 Live & functional</span>
+          </div>
+        </div>
+        <div class="pl-item reveal" data-cat="tech">
+          <div class="pl-num">06</div>
+          <div class="pl-info">
+            <div class="pl-top">
+              <h3>Security & Network Audit</h3>
+              <span class="pl-tag tech-tag">Tech</span>
+            </div>
+            <p>Small office network audit — open ports, weak passwords, outdated firmware found and fixed.</p>
+            <div class="pl-tech"><span>Nmap</span><span>Security</span><span>Networking</span></div>
+          </div>
+          <div class="pl-result">
+            <span class="plr-label">Result</span>
+            <span class="plr-val">3 ports closed · 2 updated</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section id="blog">
+    <div class="blog-wrap">
+      <div class="blog-header reveal">
+        <span class="sec-num">05</span>
+        <h2 class="sec-title">Blog</h2>
+        <div class="sec-line"></div>
+      </div>
+      <!-- Two-column editorial layout -->
+      <div class="blog-editorial">
+        <div class="blog-featured reveal" data-article="perf">
+          <div class="bf-label">Featured</div>
+          <div class="bf-cat">⚡ Performance</div>
+          <h3>How I Cut Website Load Time from 4.3s to 1.1s</h3>
+          <p>Real techniques I used to reduce client website load time by 74%. WebP images, critical CSS inlining, browser caching, and more.</p>
+          <div class="bf-meta"><span>Jan 2025</span><span>5 min read</span></div>
+          <button class="read-btn" data-id="perf">Read Article →</button>
+        </div>
+        <div class="blog-list-col">
+          <div class="bl-item reveal" data-article="design">
+            <div class="bl-cat design-c">Web Design</div>
+            <h4>Why I Always Build Mobile-First</h4>
+            <div class="bl-meta"><span>Nov 2024</span><span>4 min</span></div>
+            <button class="read-btn-sm" data-id="design">Read →</button>
+          </div>
+          <div class="bl-item reveal" data-article="framework">
+            <div class="bl-cat dev-c">Web Dev</div>
+            <h4>HTML, CSS, JS: Do You Really Need a Framework?</h4>
+            <div class="bl-meta"><span>Sep 2024</span><span>5 min</span></div>
+            <button class="read-btn-sm" data-id="framework">Read →</button>
+          </div>
+          <div class="bl-item reveal" data-article="git">
+            <div class="bl-cat dev-c">Dev Tips</div>
+            <h4>Git Workflow That Actually Saves Your Life</h4>
+            <div class="bl-meta"><span>Aug 2024</span><span>6 min</span></div>
+            <button class="read-btn-sm" data-id="git">Read →</button>
+          </div>
+          <div class="bl-item reveal" data-article="ux">
+            <div class="bl-cat design-c">UX</div>
+            <h4>5 UX Mistakes That Kill Conversions</h4>
+            <div class="bl-meta"><span>Jul 2024</span><span>4 min</span></div>
+            <button class="read-btn-sm" data-id="ux">Read →</button>
+          </div>
+          <div class="bl-item reveal" data-article="freelance">
+            <div class="bl-cat free-c">Career</div>
+            <h4>How to Price Your Freelance Web Dev Services</h4>
+            <div class="bl-meta"><span>Jun 2024</span><span>6 min</span></div>
+            <button class="read-btn-sm" data-id="freelance">Read →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-wrap">
+      <div class="contact-header reveal">
+        <span class="sec-num">06</span>
+        <h2 class="sec-title">Contact</h2>
+        <div class="sec-line"></div>
+      </div>
+      <div class="contact-body">
+        <div class="contact-left reveal">
+          <p class="contact-big">Let's build something great together.</p>
+          <p class="contact-sub">Have a project? Need help? Fill in the form or reach out directly — I'll respond within 24 hours.</p>
+          <div class="contact-links">
+            <a href="mailto:penuba4@gmail.com" class="cl-item">
+              <span class="cl-icon">✉</span>
+              <span>penuba4@gmail.com</span>
+            </a>
+            <a href="https://www.linkedin.com/in/fernando-kie-9525293ab/" target="_blank" class="cl-item">
+              <span class="cl-icon">in</span>
+              <span>fernando-kie</span>
+            </a>
+            <div class="cl-item">
+              <span class="cl-icon">📍</span>
+              <span>Indonesia</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-right reveal">
+          <div class="cf-group">
+            <label>Name *</label>
+            <input type="text" id="form-name" placeholder="Your name"/>
+          </div>
+          <div class="cf-group">
+            <label>Email *</label>
+            <input type="email" id="form-email" placeholder="your@email.com"/>
+          </div>
+          <div class="cf-group">
+            <label>Subject</label>
+            <input type="text" id="form-subject" placeholder="Project inquiry"/>
+          </div>
+          <div class="cf-group">
+            <label>Message *</label>
+            <textarea id="form-message" rows="5" placeholder="Tell me about your project..."></textarea>
+          </div>
+          <button id="send-btn" class="cf-submit">Send Message →</button>
+          <div id="form-status" class="form-status"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <span class="footer-logo">FK<span class="dot">.</span></span>
+    <p>© 2025 Fernando Kie — Tech Enthusiast & Developer</p>
+    <div class="footer-links">
+      <a href="mailto:penuba4@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/fernando-kie-9525293ab/" target="_blank">LinkedIn</a>
+      <a href="#home">↑ Top</a>
+    </div>
+  </div>
+</footer>
+
+<!-- BLOG MODAL -->
+<div id="blog-modal" class="modal-overlay">
+  <div class="modal-box">
+    <button id="close-modal">✕</button>
+    <div id="modal-content"></div>
+    <div class="modal-foot">
+      <a href="mailto:penuba4@gmail.com" class="cta-main">Contact Fernando →</a>
+    </div>
+  </div>
+</div>
+
+<!-- BACK TO TOP -->
+<a href="#home" id="back-top">↑</a>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
